@@ -175,7 +175,7 @@ async function answerFromVideoTranscript(
   const response =
     await groq.chat.completions.create({
       model:
-        "llama-3.1-8b-instant",
+        "openai/gpt-oss-20b",
 
       temperature: 0.3,
 
@@ -481,7 +481,7 @@ router.post("/ask-from-pdf", async (req, res) => {
     const relevantChunk = findRelevantChunk(chunks, question);
 
     const response = await groq.chat.completions.create({
-      model: "llama-3.1-8b-instant",
+      model: "openai/gpt-oss-20b",
       temperature: 0.3,
       messages: [
         {
@@ -551,7 +551,7 @@ router.post("/global-ask", async (req, res) => {
     }
 
     const response = await groq.chat.completions.create({
-      model: "llama-3.1-8b-instant",
+      model: "openai/gpt-oss-20b",
       temperature: 0.4,
       messages: [
         {
@@ -656,7 +656,7 @@ router.post(
         const response =
           await groq.chat.completions.create({
             model:
-              "llama-3.1-8b-instant",
+              "openai/gpt-oss-20b",
 
             temperature: 0.4,
 
@@ -687,7 +687,7 @@ router.post(
         const response =
           await groq.chat.completions.create({
             model:
-              "llama-3.1-8b-instant",
+              "openai/gpt-oss-20b",
 
             temperature: 0.4,
 
@@ -889,7 +889,7 @@ if (category === "audio") {
         const response =
           await groq.chat.completions.create({
             model:
-              "llama-3.1-8b-instant",
+              "openai/gpt-oss-20b",
 
             temperature: 0.3,
 
