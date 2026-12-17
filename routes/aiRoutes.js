@@ -88,9 +88,7 @@ async function askImageAI(
 ) {
   const response =
     await groq.chat.completions.create({
-      model:
-        "meta-llama/llama-4-scout-17b-16e-instruct",
-
+model: "openai/gpt-oss-20b",
       temperature: 0.2,
       max_completion_tokens: 1500,
 
